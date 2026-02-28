@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUSIC STREAM</title>
+<style>
+        body {
+            text-align: center;
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        .container {
+            max-width: 600px;
+            background-color: #1e1e1e;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px auto;
+        }
+
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+
+        button {
+            padding: 12px 20px;
+            border-radius: 10px;
+            border: none;
+            background-color: #5f5b5b;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+
+        input {
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            background-color: #fcfaf8;
+            font-size: 15px;
+            
+        }
+
+        .dati {
+            text-align: center;
+            width: 400px;
+
+        }
+
+
+        button:hover {
+            background-color: #000000;
+        }
+    </style>
+
+
+
+
+</head>
+
+<body>
+
+    <h1>MUSIC STREAM</h1>
+
+    <form>
+        <div class="container">
+            <label>Nome:</label>
+            <input type="text" class="dati" placeholder="Inserire il nome">
+
+            <label>Cognome:</label>
+            <input type="text" class="dati" placeholder="Inserire il cognome">
+
+            <label>Email:</label>
+            <input type="email" class="dati" placeholder="Inserire l'email">
+
+            <label>Password:</label>
+            <input type="password" class="dati" placeholder="Inserire la password">
+
+            <label>Data di nascita:</label>
+            <input type="date" class="dati">
+
+            <label>Numero di telefono:</label>
+            <input type="number" class="dati" placeholder="Inserire il numero">
+        </div>
+    </form>
+
+    <form>
+        <div class="container">
+            <h4>INSERIRE I GUSTI MUSICALI:</h4>
+
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="musica" value="Pop">Pop</label>
+                <label><input type="checkbox" name="musica" value="Tecno">Tecno</label>
+                <label><input type="checkbox" name="musica" value="Rap">Rap</label>
+                <label><input type="checkbox" name="musica" value="House">House</label>
+                <label><input type="checkbox" name="musica" value="Indie">Indie</label>
+                <label><input type="checkbox" name="musica" value="Hip Hop">Hip Hop</label>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="termini">
+                    Accetto i termini e le condizioni
+                </label>
+            </div>
+
+            <button type="submit">Registrati</button>
+        </div>
+    </form>
+
+</body>
+</html>
